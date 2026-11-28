@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="FIRE TV STICK IPTV">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#002B7F"/><stop offset="100%" stop-color="#0041BF"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)" rx="16"/><rect x="180" y="60" width="440" height="250" rx="12" fill="#1a1a2e" stroke="#FCD116" stroke-width="4"/><rect x="200" y="80" width="133" height="210" fill="#002B7F"/><rect x="333" y="80" width="134" height="210" fill="#FCD116"/><rect x="467" y="80" width="133" height="210" fill="#CE1126"/><rect x="560" y="296" width="70" height="22" rx="4" fill="#fff" stroke="#1a1a2e" stroke-width="3"/><rect x="360" y="310" width="80" height="26" fill="#1a1a2e"/><rect x="310" y="336" width="180" height="12" rx="6" fill="#FCD116"/>
+<text x="400" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#fff">FIRE TV STICK IPTV</text>
+</svg>
