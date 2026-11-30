@@ -2664,10 +2664,11 @@
       "keyword": "forum smart iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-11-30",
       "post_id": null,
-      "trunk": "apps_players"
+      "trunk": "apps_players",
+      "url": "https://romaniaiptv.tv/blog/forum-smart-iptv/"
     },
     {
       "keyword": "fox iptv",
