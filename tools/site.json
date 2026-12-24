@@ -1,0 +1,14 @@
+{
+ "base": "https://romaniaiptv.tv",
+ "name": "Romania IPTV",
+ "lang": "ro",
+ "logo": "https://romaniaiptv.tv/assets/logo.webp",
+ "indexnow_key": "f4fcb1ccac873267fab60a8174d827e0",
+ "min_words": 2000,
+ "prices_eur_1_device": {
+  "1 luna": "15,99",
+  "3 luni": "30,99",
+  "6 luni": "45,99",
+  "12 luni": "69,99"
+ }
+}

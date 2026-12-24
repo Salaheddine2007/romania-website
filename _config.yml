@@ -1,0 +1,4 @@
+# keep internal tooling and queue files out of the published site
+exclude:
+  - tools
+  - assets/romania_keyword_tracking.json
