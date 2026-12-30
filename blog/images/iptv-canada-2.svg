@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="Inter,Arial,sans-serif">
+<rect width="800" height="450" fill="#FFFFFF"/><rect width="800" height="90" fill="#002B7F"/><rect y="90" width="800" height="8" fill="#FCD116"/>
+<text x="400" y="56" fill="#fff" font-size="28" font-weight="700" text-anchor="middle">Jurnalul de la 19:00 din România, văzut din Canada</text>
+<g text-anchor="middle">
+<rect x="35" y="150" width="225" height="210" rx="14" fill="#f5f7fb" stroke="#002B7F" stroke-width="2"/>
+<rect x="288" y="150" width="225" height="210" rx="14" fill="#f5f7fb" stroke="#002B7F" stroke-width="2"/>
+<rect x="540" y="150" width="225" height="210" rx="14" fill="#f5f7fb" stroke="#002B7F" stroke-width="2"/>
+<g font-size="21" font-weight="600" fill="#1a1a1a"><text x="147" y="195">București</text><text x="400" y="195">Toronto / Montreal</text><text x="652" y="195">Vancouver</text></g>
+<g font-size="56" font-weight="800"><text x="147" y="280" fill="#CE1126">19:00</text><text x="400" y="280" fill="#002B7F">12:00</text><text x="652" y="280" fill="#002B7F">10:00</text></g>
+<g font-size="17" fill="#5a5a5a"><text x="147" y="325">ora României</text><text x="400" y="325">cu 7 ore în urmă</text><text x="652" y="325">cu 9 ore în urmă</text></g>
+<text x="400" y="410" font-size="17" fill="#5a5a5a">Orele de iarnă. Diferențele se schimbă în anumite perioade ale anului.</text>
+</g></svg>
