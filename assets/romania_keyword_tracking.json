@@ -3194,10 +3194,11 @@
       "keyword": "iptv canadian",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-12-31",
       "post_id": null,
-      "trunk": "general"
+      "trunk": "general",
+      "url": "https://romaniaiptv.tv/blog/iptv-canadian/"
     },
     {
       "keyword": "iptv ce este",
